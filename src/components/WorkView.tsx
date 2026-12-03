@@ -23,6 +23,7 @@ import {
   Palette,
   ExternalLink,
   Film,
+  Globe,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { usePortfolio } from '../context/PortfolioContext';
@@ -55,6 +56,8 @@ export const WorkView: React.FC = () => {
 
   const getCategoryIcon = (catId: WorkCategory) => {
     switch (catId) {
+      case 'social-media-strategist':
+        return <Globe className="w-4 h-4" />;
       case 'social-media':
         return <Share2 className="w-4 h-4" />;
       case 'freelancing':
@@ -87,11 +90,13 @@ export const WorkView: React.FC = () => {
         </h1>
 
         <p className="text-stone-600 text-[15px] sm:text-base leading-relaxed">
-          Detailed breakdown of executive digital marketing leadership at{' '}
+          Detailed breakdown of my current role as{' '}
+          <strong className="text-stone-900 font-semibold">Social Media Manager &amp; Strategist</strong> at{' '}
+          <strong className="text-stone-900 font-semibold">Norfolk Technology Services Pvt Ltd.</strong>, prior experience at{' '}
           <strong className="text-stone-900 font-semibold">Shiv Shakti Developers Builders Pvt Ltd.</strong> (4 sites, 230+ creatives, 220+ reels),{' '}
-          <strong className="text-stone-900 font-semibold">Freelance Social Media & Video Editing</strong> at Vibrant Norta (423K+ views, 27+ reels),{' '}
-          <strong className="text-stone-900 font-semibold">Graphic Designing</strong> across 3 real estate brands with 15+ festival campaigns, and{' '}
-          <strong className="text-stone-900 font-semibold">Self-Edited Reels Archive</strong> (60+ videos in Premiere Pro & CapCut).
+          <strong className="text-stone-900 font-semibold">Freelance Social Media &amp; Video Editing</strong> at Vibrant Norta (423K+ views, 27+ reels),{' '}
+          <strong className="text-stone-900 font-semibold">Graphic Designing</strong> across 3 real estate brands, and{' '}
+          <strong className="text-stone-900 font-semibold">Self-Edited Reels Archive</strong> (60+ videos).
         </p>
 
         {/* Global Key Stats Bar */}
@@ -131,7 +136,9 @@ export const WorkView: React.FC = () => {
         <div className="flex flex-wrap items-center gap-2 p-1.5 bg-stone-100/90 rounded-2xl border border-stone-200/80 w-fit max-w-full">
           {workCategories.map((cat) => {
             const badgeText =
-              cat.id === 'self-editing'
+              cat.id === 'social-media-strategist'
+                ? 'Current'
+                : cat.id === 'self-editing'
                 ? '60+ Reels'
                 : cat.id === 'all'
                 ? workProjectsList.length
@@ -155,7 +162,11 @@ export const WorkView: React.FC = () => {
                 <span className="font-semibold">{cat.name}</span>
                 <span
                   className={`text-[10px] font-mono px-1.5 py-0.5 rounded-md ${
-                    cat.id === 'self-editing'
+                    cat.id === 'social-media-strategist'
+                      ? isActive
+                        ? 'bg-emerald-700 text-emerald-100 font-bold'
+                        : 'bg-emerald-100 text-emerald-800 font-bold'
+                      : cat.id === 'self-editing'
                       ? isActive
                         ? 'bg-red-800 text-red-200 font-bold'
                         : 'bg-red-100 text-red-700 font-bold'
@@ -199,17 +210,113 @@ export const WorkView: React.FC = () => {
             </p>
           </div>
 
-          <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200/80 text-emerald-800 text-xs font-mono font-medium self-start sm:self-auto">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span>Active & In Production</span>
-          </div>
+          {selectedCategory === 'social-media' ? (
+            <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-stone-100 border border-stone-200/80 text-stone-700 text-xs font-mono font-medium self-start sm:self-auto">
+              <span className="w-2 h-2 rounded-full bg-stone-400" />
+              <span>Completed Tenure</span>
+            </div>
+          ) : (
+            <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200/80 text-emerald-800 text-xs font-mono font-medium self-start sm:self-auto">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span>
+                {selectedCategory === 'social-media-strategist'
+                  ? 'Current Role'
+                  : 'Active & In Production'}
+              </span>
+            </div>
+          )}
         </div>
 
         {/* Core Resume Accomplishments & Scope */}
         <div className="space-y-2">
           <div className="text-[10px] font-mono uppercase tracking-wider text-stone-400 font-semibold">
-            OFFICIAL RESUME SCOPE & DELIVERABLES
+            OFFICIAL RESUME SCOPE &amp; DELIVERABLES
           </div>
+
+          {/* TAB 0: SOCIAL MEDIA MANAGER & STRATEGIST (NORFOLK TECHNOLOGY SERVICES) */}
+          {selectedCategory === 'social-media-strategist' && (
+            <div className="space-y-3 pt-1">
+              {/* Platform Coverage Strip */}
+              <div className="p-3.5 sm:p-4 rounded-xl bg-gradient-to-r from-indigo-50/80 via-blue-50/50 to-stone-50 border border-indigo-200/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div className="space-y-0.5">
+                  <div className="text-[10px] font-mono uppercase tracking-wider text-indigo-700 font-semibold">
+                    MULTI-BRAND COVERAGE · 5 COMPANIES
+                  </div>
+                  <div className="text-xs sm:text-[13px] text-stone-700">
+                    Managing organic presence and paid growth across all active channels for each company under the organization:
+                  </div>
+                </div>
+                <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+                  {['Instagram', 'Facebook', 'X', 'LinkedIn', 'Threads', 'YouTube'].map((platform) => (
+                    <span
+                      key={platform}
+                      className="px-2 py-0.5 rounded-md bg-white border border-indigo-200/70 text-stone-800 text-[11px] font-mono font-medium"
+                    >
+                      {platform}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <motion.div
+                  whileHover={{ scale: 1.015, y: -2 }}
+                  transition={{ duration: 0.2, ease: 'easeOut' }}
+                  className="p-3.5 rounded-xl bg-white border border-stone-200/80 space-y-1 hover:border-indigo-300 hover:shadow-xs transition-all"
+                >
+                  <div className="flex items-center gap-2 text-stone-900 font-semibold text-xs">
+                    <span className="text-indigo-500 font-mono">01.</span>
+                    <span>Content Strategy &amp; Research</span>
+                  </div>
+                  <p className="text-xs text-stone-600 leading-relaxed">
+                    Researching industry trends, competitor positioning, and content angles to plan monthly calendars tailored to each of the 5 brands.
+                  </p>
+                </motion.div>
+
+                <motion.div
+                  whileHover={{ scale: 1.015, y: -2 }}
+                  transition={{ duration: 0.2, ease: 'easeOut' }}
+                  className="p-3.5 rounded-xl bg-white border border-stone-200/80 space-y-1 hover:border-indigo-300 hover:shadow-xs transition-all"
+                >
+                  <div className="flex items-center gap-2 text-stone-900 font-semibold text-xs">
+                    <span className="text-indigo-500 font-mono">02.</span>
+                    <span>Writing &amp; Design Collaboration</span>
+                  </div>
+                  <p className="text-xs text-stone-600 leading-relaxed">
+                    Writing scripts, campaign copy, and clear creative briefs—working closely with the in-house design team through review rounds to keep every deliverable on-brand.
+                  </p>
+                </motion.div>
+
+                <motion.div
+                  whileHover={{ scale: 1.015, y: -2 }}
+                  transition={{ duration: 0.2, ease: 'easeOut' }}
+                  className="p-3.5 rounded-xl bg-white border border-stone-200/80 space-y-1 hover:border-indigo-300 hover:shadow-xs transition-all"
+                >
+                  <div className="flex items-center gap-2 text-stone-900 font-semibold text-xs">
+                    <span className="text-indigo-500 font-mono">03.</span>
+                    <span>Captions, Publishing &amp; Scheduling</span>
+                  </div>
+                  <p className="text-xs text-stone-600 leading-relaxed">
+                    Writing platform-native captions, optimizing hashtags and metadata, and managing daily posting and scheduling queues across all active social accounts.
+                  </p>
+                </motion.div>
+
+                <motion.div
+                  whileHover={{ scale: 1.015, y: -2 }}
+                  transition={{ duration: 0.2, ease: 'easeOut' }}
+                  className="p-3.5 rounded-xl bg-white border border-stone-200/80 space-y-1 hover:border-indigo-300 hover:shadow-xs transition-all"
+                >
+                  <div className="flex items-center gap-2 text-stone-900 font-semibold text-xs">
+                    <span className="text-indigo-500 font-mono">04.</span>
+                    <span>Google Ads &amp; Meta Ads</span>
+                  </div>
+                  <p className="text-xs text-stone-600 leading-relaxed">
+                    Planning, launching, and optimizing paid campaigns across Google Ads (Search &amp; Display) and Meta Ads—covering audience targeting, A/B testing, and conversion tracking.
+                  </p>
+                </motion.div>
+              </div>
+            </div>
+          )}
 
           {/* TAB 1: SOCIAL MEDIA EXECUTIVE (SHIV SHAKTI) */}
           {selectedCategory === 'social-media' && (
@@ -462,7 +569,7 @@ export const WorkView: React.FC = () => {
           {selectedCategory === 'all' && (
             <div className="p-4 rounded-xl bg-white border border-stone-200/80 space-y-2">
               <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-                Combining executive digital marketing leadership at Shiv Shakti Developers Builders Pvt Ltd. (230+ creatives, 220+ reels, 12+ Meta ad campaigns), viral video editing at Vibrant Norta (423K+ views, 27+ reels), and comprehensive graphic design across 3 real estate brands.
+                Spanning my current role as Social Media Manager &amp; Strategist at Norfolk Technology Services Pvt Ltd. (multi-brand content, Google Ads &amp; Meta Ads), prior executive work at Shiv Shakti Developers Builders Pvt Ltd. (230+ creatives, 220+ reels, 12+ Meta ad campaigns), freelance video editing at Vibrant Norta (423K+ views, 27+ reels), and graphic design across 3 real estate brands.
               </p>
             </div>
           )}
@@ -713,6 +820,48 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, index, onOpenCaseStu
 // BESPOKE VISUAL REPRESENTATION FRAME
 // ==========================================
 const VisualRepresentationFrame: React.FC<{ project: WorkProject }> = ({ project }) => {
+  // Case 0: Norfolk Technology Services Pvt Ltd.
+  if (
+    project.id === 'norfolk-mnc-multi-brand-strategy' ||
+    project.category === 'social-media-strategist'
+  ) {
+    return (
+      <div className="h-32 sm:h-36 rounded-xl bg-gradient-to-br from-slate-950 via-indigo-950/75 to-blue-950/60 text-white p-3.5 flex flex-col justify-between overflow-hidden relative border border-indigo-800/60 shadow-inner">
+        <div className="flex items-center justify-between text-[10px] font-mono text-indigo-200">
+          <div className="flex items-center gap-1.5">
+            <span className="w-2 h-2 rounded-full bg-emerald-400 inline-block animate-pulse" />
+            <span>SOCIAL STRATEGY &amp; PAID MEDIA OPERATIONS</span>
+          </div>
+          <span className="text-sky-300 font-semibold">GOOGLE ADS · META ADS</span>
+        </div>
+
+        <div className="grid grid-cols-4 gap-2 text-center py-1">
+          <div className="bg-slate-900/90 p-2 rounded-lg border border-indigo-800/50">
+            <div className="text-[9px] font-mono text-indigo-300">PORTFOLIO</div>
+            <div className="text-xs font-bold text-sky-400 font-mono pt-0.5">5 Brands</div>
+          </div>
+          <div className="bg-slate-900/90 p-2 rounded-lg border border-indigo-800/50">
+            <div className="text-[9px] font-mono text-indigo-300">CHANNELS</div>
+            <div className="text-xs font-bold text-amber-300 font-mono pt-0.5">6 Platforms</div>
+          </div>
+          <div className="bg-slate-900/90 p-2 rounded-lg border border-indigo-800/50">
+            <div className="text-[9px] font-mono text-indigo-300">WORKFLOW</div>
+            <div className="text-xs font-bold text-emerald-400 font-mono pt-0.5">End-to-End</div>
+          </div>
+          <div className="bg-slate-900/90 p-2 rounded-lg border border-indigo-800/50">
+            <div className="text-[9px] font-mono text-indigo-300">PAID ADS</div>
+            <div className="text-xs font-bold text-violet-300 font-mono pt-0.5">Google &amp; Meta</div>
+          </div>
+        </div>
+
+        <div className="flex items-center justify-between text-[10px] text-slate-400 font-mono">
+          <span>IG · FB · X · LINKEDIN · THREADS · YOUTUBE</span>
+          <span className="text-emerald-400 font-semibold">CURRENT ROLE</span>
+        </div>
+      </div>
+    );
+  }
+
   // Case 1: Shiv Shakti 4-Site Digital Architecture & Multi-Platform Management (Overall Deliverables)
   if (
     project.id === 'ss-executive-overall-deliverables' ||

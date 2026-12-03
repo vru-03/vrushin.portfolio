@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { WorkCategory } from '../types/portfolio';
 import {
+  norfolkSoftwareStack,
   socialMediaSoftwareStack,
   freelanceSoftwareStack,
   graphicDesignSoftwareStack,
@@ -18,8 +19,16 @@ export const SoftwareStackShowcase: React.FC<SoftwareStackShowcaseProps> = ({ ac
   const [selectedToolId, setSelectedToolId] = useState<string | null>(null);
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
 
+  useEffect(() => {
+    setCategoryFilter('all');
+    setSelectedToolId(null);
+  }, [activeTab]);
+
   // Determine tools to show based on active tab
   const getToolsForTab = (): SoftwareTool[] => {
+    if (activeTab === 'social-media-strategist') {
+      return norfolkSoftwareStack;
+    }
     if (activeTab === 'social-media') {
       return socialMediaSoftwareStack;
     }
@@ -33,7 +42,13 @@ export const SoftwareStackShowcase: React.FC<SoftwareStackShowcaseProps> = ({ ac
       return selfEditingSoftwareStack;
     }
     // For 'all'
-    return [...socialMediaSoftwareStack, ...graphicDesignSoftwareStack, ...freelanceSoftwareStack, ...selfEditingSoftwareStack];
+    return [
+      ...norfolkSoftwareStack,
+      ...socialMediaSoftwareStack,
+      ...graphicDesignSoftwareStack,
+      ...freelanceSoftwareStack,
+      ...selfEditingSoftwareStack,
+    ];
   };
 
   const currentTools = getToolsForTab();
@@ -62,7 +77,9 @@ export const SoftwareStackShowcase: React.FC<SoftwareStackShowcaseProps> = ({ ac
             </h3>
           </div>
           <p className="text-xs text-stone-500">
-            {activeTab === 'social-media'
+            {activeTab === 'social-media-strategist'
+              ? 'Strategy, multi-brand publishing, Google Ads & Meta Ads stack powering daily social operations'
+              : activeTab === 'social-media'
               ? 'Official software stack powering 4 builder sites, 230+ creatives, 220+ reels & 12+ ad campaigns'
               : activeTab === 'freelancing'
               ? 'Video post-production, technical & research software utilized across Vibrant Norta and digital deliverables'
@@ -70,7 +87,7 @@ export const SoftwareStackShowcase: React.FC<SoftwareStackShowcaseProps> = ({ ac
               ? 'Creative software and AI composition tools applied across 220+ social creatives and 15+ festival campaigns'
               : activeTab === 'self-editing'
               ? 'Video post-production, kinetic sound design, and color grading software utilized across 60+ self-edited reels'
-              : 'Complete creative & technical software suite across executive tenure, freelance practice, and video archives'}
+              : 'Complete strategy, paid media, design & video software suite across full-time roles and freelance projects'}
           </p>
         </div>
 

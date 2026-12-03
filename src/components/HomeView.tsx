@@ -90,6 +90,26 @@ export const HomeView: React.FC = () => {
 
             <ul className="space-y-2.5 text-[14px] text-stone-700 leading-relaxed">
               <li className="flex items-start gap-2.5">
+                <span className="text-emerald-500 select-none text-xs mt-1">•</span>
+                <span>
+                  <button
+                    onClick={() => navigateToWorkTab('social-media-strategist')}
+                    className="font-medium text-stone-900 hover:text-stone-600 transition-colors cursor-pointer inline-flex flex-wrap items-center gap-1.5 text-left group"
+                  >
+                    <span>
+                      Social Media Manager &amp; Strategist at{' '}
+                      <span className="underline underline-offset-2">Norfolk Technology Services Pvt Ltd.</span>
+                    </span>
+                    <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-emerald-50 border border-emerald-200/80 text-emerald-700 text-[10px] font-mono font-semibold">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                      Current
+                    </span>
+                    <ArrowUpRight className="w-3.5 h-3.5 text-stone-400 group-hover:text-stone-800 transition-colors shrink-0" />
+                  </button>
+                </span>
+              </li>
+
+              <li className="flex items-start gap-2.5">
                 <span className="text-stone-400 select-none text-xs mt-1">•</span>
                 <span>
                   <button
@@ -97,7 +117,7 @@ export const HomeView: React.FC = () => {
                     className="font-medium text-stone-900 hover:text-stone-600 transition-colors cursor-pointer inline-flex items-center gap-1 text-left group"
                   >
                     <span>
-                      Social Media Executive at{' '}
+                      Former Social Media Executive at{' '}
                       <span className="underline underline-offset-2">Shiv Shakti Developers Builders Pvt Ltd.</span>
                     </span>
                     <ArrowUpRight className="w-3.5 h-3.5 text-stone-400 group-hover:text-stone-800 transition-colors shrink-0" />
@@ -356,15 +376,19 @@ export const HomeView: React.FC = () => {
           </div>
 
           <div className="space-y-3">
-            {homeProjectsPreview.map((proj, idx) => (
+            {homeProjectsPreview.map((proj) => (
               <motion.div
                 key={proj.id}
                 initial={{ opacity: 0, x: -8 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 whileHover={{ scale: 1.018, x: 4 }}
+                transition={{ duration: 0.2, ease: 'easeOut' }}
+                className="flex items-start gap-3.5 group cursor-pointer p-2.5 -mx-2.5 rounded-xl hover:bg-stone-100/80 transition-colors"
                 onClick={() => {
-                  if (proj.id === 'self-edited-reels') {
+                  if (proj.id === 'norfolk-technology-services') {
+                    navigateToWorkTab('social-media-strategist');
+                  } else if (proj.id === 'self-edited-reels') {
                     navigateToWorkTab('self-editing');
                   } else if (proj.id === 'vibrant-norta-freelance') {
                     navigateToWorkTab('freelancing');

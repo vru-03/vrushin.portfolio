@@ -9,9 +9,127 @@ export interface SoftwareTool {
   deliverablesSummary: string;
   brandColor: string;
   accentBg: string;
-  tabAssociation: 'social-media' | 'freelancing' | 'graphic-design' | 'both';
+  tabAssociation: 'social-media-strategist' | 'social-media' | 'freelancing' | 'graphic-design' | 'both';
   icon: React.ReactNode;
 }
+
+export const norfolkSoftwareStack: SoftwareTool[] = [
+  {
+    id: 'norfolk-google-ads',
+    name: 'Google Ads',
+    category: 'Paid Advertising',
+    badge: 'Search, Display & Performance Campaigns',
+    creativeRole:
+      'Campaign setup and management across Search, Display, and Performance funnels—covering keyword research, ad copy, bid strategy, audience targeting, conversion tracking, and ROI optimization.',
+    deliverablesSummary: 'Paid Search, Display & Conversion Campaigns',
+    brandColor: '#4285F4',
+    accentBg: 'bg-blue-50/80 border-blue-200/80',
+    tabAssociation: 'social-media-strategist',
+    icon: (
+      <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none">
+        <path d="M3.6 17.4L10.3 5.8a2.2 2.2 0 013.8 2.2L7.4 19.6a2.2 2.2 0 01-3.8-2.2z" fill="#FBBC04" />
+        <path d="M20.4 17.4L13.7 5.8a2.2 2.2 0 00-3.8 2.2l6.7 11.6a2.2 2.2 0 003.8-2.2z" fill="#4285F4" />
+        <circle cx="5.5" cy="18.5" r="2.2" fill="#34A853" />
+      </svg>
+    ),
+  },
+  {
+    id: 'norfolk-meta-ads',
+    name: 'Meta Ads Manager',
+    category: 'Paid Advertising',
+    badge: 'Facebook & Instagram Campaigns',
+    creativeRole:
+      'Planned and managed paid acquisition, brand awareness, and retargeting campaigns across multiple brand accounts—directing ad concepts with the design team, running copy A/B tests, and pacing budgets.',
+    deliverablesSummary: 'Multi-Brand Meta Paid Campaigns & Retargeting',
+    brandColor: '#0081FB',
+    accentBg: 'bg-indigo-50/80 border-indigo-200/80',
+    tabAssociation: 'social-media-strategist',
+    icon: (
+      <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none">
+        <path
+          d="M12 18.2c-2.48-.18-6.65-3.95-6.65-7.62 0-2.61 2.08-4.72 4.65-4.72 1.25 0 2.37.5 3.19 1.41.22.25.43.52.61.81.18-.29.39-.56.61-.81.82-.91 1.94-1.41 3.19-1.41 2.57 0 4.65 2.11 4.65 4.72 0 3.67-4.17 7.44-6.65 7.62z"
+          fill="#0081FB"
+        />
+      </svg>
+    ),
+  },
+  {
+    id: 'norfolk-6-platforms',
+    name: 'Social Channel Suite',
+    category: 'Multi-Channel Management',
+    badge: 'IG · FB · X · LinkedIn · Threads · YouTube',
+    creativeRole:
+      'Managing daily publishing, tailored captions, and community engagement across Instagram, Facebook, X, LinkedIn, Threads, and YouTube for all portfolio brands.',
+    deliverablesSummary: 'Cross-Channel Brand Publishing & Engagement',
+    brandColor: '#0A66C2',
+    accentBg: 'bg-sky-50/80 border-sky-200/80',
+    tabAssociation: 'social-media-strategist',
+    icon: (
+      <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none">
+        <rect width="24" height="24" rx="5" fill="#0A66C2" />
+        <circle cx="8" cy="8.5" r="1.4" fill="#FFFFFF" />
+        <path d="M6.8 11.2h2.4V18H6.8v-6.8zm4.2 0h2.3v1c.4-.7 1.2-1.2 2.2-1.2 2 0 2.8 1.3 2.8 3.2V18h-2.4v-3.4c0-.9-.3-1.5-1.2-1.5-.8 0-1.3.5-1.3 1.5V18H11v-6.8z" fill="#FFFFFF" />
+      </svg>
+    ),
+  },
+  {
+    id: 'norfolk-content-design-ops',
+    name: 'Strategy, Copy & Design Briefing',
+    category: 'Creative Direction',
+    badge: 'Content Pipeline & Design Handoff',
+    creativeRole:
+      'Handling content research, ideation, script and copywriting, and clear creative briefs for the in-house design team—guiding each piece from concept to approved visuals and videos.',
+    deliverablesSummary: 'Research, Copywriting, Creative Briefs & Reviews',
+    brandColor: '#111827',
+    accentBg: 'bg-stone-100 border-stone-200',
+    tabAssociation: 'social-media-strategist',
+    icon: (
+      <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none">
+        <rect width="24" height="24" rx="5" fill="#111827" />
+        <path d="M6.5 6.5l3.2.3v10.7l-3.2-.3V6.5zm3.2 0l7.8 11V6.5h-2.2v8.5L9.7 6.5z" fill="#FFFFFF" />
+      </svg>
+    ),
+  },
+  {
+    id: 'norfolk-scheduling-suite',
+    name: 'Cross-Platform Scheduling & Ops',
+    category: 'Publishing & Scheduling',
+    badge: 'Editorial Calendars & Publishing Queues',
+    creativeRole:
+      'Coordinating monthly content calendars, posting queues, platform-specific captions, hashtags, and YouTube metadata across multiple brand accounts.',
+    deliverablesSummary: 'Editorial Calendars & Consistent Publishing Cadence',
+    brandColor: '#2C4BFF',
+    accentBg: 'bg-violet-50/80 border-violet-200/80',
+    tabAssociation: 'social-media-strategist',
+    icon: (
+      <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none">
+        <rect width="24" height="24" rx="5" fill="#2C4BFF" />
+        <path d="M6 8.5L12 11.5L18 8.5L12 5.5L6 8.5Z" fill="#FFFFFF" />
+        <path d="M6 12L12 15L18 12" stroke="#FFFFFF" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M6 15.5L12 18.5L18 15.5" stroke="#FFFFFF" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    ),
+  },
+  {
+    id: 'norfolk-analytics-ga4',
+    name: 'Google Analytics (GA4) & Insights',
+    category: 'Strategy & Analytics',
+    badge: 'Performance Tracking & Reporting',
+    creativeRole:
+      'Tracking audience retention, engagement benchmarks, ad conversions, and traffic attribution across brands to guide ongoing strategy and reporting.',
+    deliverablesSummary: 'Performance Dashboards & Campaign Reporting',
+    brandColor: '#E37400',
+    accentBg: 'bg-amber-50/80 border-amber-200/80',
+    tabAssociation: 'social-media-strategist',
+    icon: (
+      <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none">
+        <rect x="16" y="4" width="4" height="16" rx="2" fill="#F9AB00" />
+        <rect x="10" y="10" width="4" height="10" rx="2" fill="#E37400" />
+        <circle cx="6" cy="18" r="2" fill="#E37400" />
+      </svg>
+    ),
+  },
+];
 
 export const socialMediaSoftwareStack: SoftwareTool[] = [
   {

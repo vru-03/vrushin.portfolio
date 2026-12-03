@@ -17,11 +17,38 @@ export interface CategoryInfo {
 
 export const workCategories: CategoryInfo[] = [
   {
+    id: 'social-media-strategist',
+    name: 'Manager & Strategist',
+    roleTitle: 'Social Media Manager & Strategist',
+    companyOrContext: 'Norfolk Technology Services Pvt Ltd. (MNC)',
+    period: '2026 – Present',
+    tagline:
+      'Multi-Brand Social Strategy, Content Direction, Publishing & Paid Ads (Google & Meta)',
+    description:
+      'Managing social media strategy, content operations, and paid campaigns at Norfolk Technology Services Pvt Ltd., a multinational organization overseeing 5 distinct company brands. Handling the complete workflow from content research and script/copywriting to briefing the in-house design team, writing captions, scheduling across Instagram, Facebook, X, LinkedIn, Threads, and YouTube, and running Google Ads and Meta Ads.',
+    stats: [
+      { label: 'Brands Managed', value: '5 Companies' },
+      { label: 'Social Channels', value: '6 Platforms' },
+      { label: 'Paid Acquisition', value: 'Google & Meta Ads' },
+      { label: 'Workflow', value: 'Concept to Launch' },
+      { label: 'Creative Ops', value: 'Copy & Design Briefs' },
+      { label: 'Platforms', value: 'IG, FB, X, LI, Threads, YT' },
+    ],
+    capabilities: [
+      'Multi-Brand Content Strategy & Monthly Editorial Calendars',
+      'Trend Research, Scriptwriting, Copywriting & Design Team Briefing',
+      'Platform-Native Captions, Posting & Scheduling (IG, FB, X, LinkedIn, Threads, YouTube)',
+      'Performance Marketing via Google Ads & Meta Ads',
+      'Creative Direction, Brand Voice Consistency & Quality Review',
+      'Analytics Tracking, Competitor Research & Campaign Optimization',
+    ],
+  },
+  {
     id: 'social-media',
     name: 'Social Media Executive',
     roleTitle: 'Social Media Executive',
     companyOrContext: 'Shiv Shakti Developers Builders Pvt Ltd.',
-    period: 'Feb 2024 – Present',
+    period: 'Feb 2024 – 2026',
     tagline: 'End-to-End Content, Graphic Design, Paid Ads & Multi-Site Operations',
     description:
       'Managed digital marketing across 4 site accounts and 3 social platforms. Created 230+ creatives and 220+ posts/reels for property & project promotion. Executed 12+ Facebook & Instagram ad campaigns from strategy to launch. Owned end-to-end content, graphic design, paid ads & social media management.',
@@ -122,31 +149,92 @@ export const workCategories: CategoryInfo[] = [
   {
     id: 'all',
     name: 'All Experience',
-    roleTitle: 'Social Media Executive, Video Editor & Graphic Designer',
-    companyOrContext: 'Executive Post + Freelance Practice + Brand Design',
+    roleTitle: 'Social Media Manager & Strategist, Executive, Video Editor & Designer',
+    companyOrContext: 'Norfolk Technology Services + Prior Executive & Freelance Work',
     period: '2024 – Present',
-    tagline: 'Comprehensive Overview of Executive Post, Viral Video Editing & Graphic Design',
+    tagline: 'Overview of Multi-Brand Strategy, Paid Media, Social Operations, Video & Design',
     description:
-      'A unified portfolio combining enterprise-grade real estate digital marketing leadership at Shiv Shakti Developers Builders Pvt Ltd. (230+ creatives, 220+ reels, 12+ Meta ad campaigns), viral short-form video editing at Vibrant Norta (423K+ views, top 59.8K), and high-craft graphic design across 3 major real estate brands.',
+      'A unified portfolio covering my current role as Social Media Manager & Strategist at Norfolk Technology Services Pvt Ltd., prior work as Social Media Executive at Shiv Shakti Developers Builders Pvt Ltd. (230+ creatives, 220+ reels, 12+ Meta ad campaigns), freelance video editing at Vibrant Norta (423K+ views), and graphic design across real estate brands.',
     stats: [
-      { label: 'Site Accounts & Brands', value: '4 Sites / 3 Brands' },
-      { label: 'Total Creatives & Content', value: '450+ Assets' },
+      { label: 'Current Portfolio', value: '5 Brands · 6 Platforms' },
+      { label: 'Prior Builder Sites', value: '4 Sites / 3 Brands' },
+      { label: 'Total Creatives & Reels', value: '450+ Assets · 60+ Edits' },
+      { label: 'Paid Ad Platforms', value: 'Google Ads & Meta Ads' },
       { label: 'Short-Form Video Views', value: '423K+ Views' },
-      { label: 'Festival Campaigns', value: '15+ Occasions' },
-      { label: 'Meta Ad Campaigns', value: '12+ Executed' },
-      { label: 'Creative Tech Stack', value: 'Buffer, HubSpot, Adobe' },
+      { label: 'Social Channels', value: 'IG, FB, X, LI, Threads, YT' },
     ],
     capabilities: [
-      'Multi-Site Real Estate Digital Marketing (Buffer, HubSpot, Meta Suite)',
-      'High-Craft Visual Design & Hoardings (Photoshop, Canva, Illustrator)',
-      'Viral Short-Form Content Creation & Video Editing (Premiere Pro & CapCut)',
-      'Full-Funnel Paid Advertising & Inbound Lead Acquisition (12+ Meta Campaigns)',
-      'Multi-Brand Visual Identity Governance Across 3 Premier Accounts',
+      'Multi-Brand Social Strategy & Editorial Planning',
+      'Content Research, Copywriting, Design Direction, Captions & Scheduling',
+      'Full-Funnel Paid Advertising Across Google Ads & Meta Ads',
+      'Visual Design, Hoardings & Video Post-Production (Adobe Suite & CapCut)',
+      'CRM Lead Pipelines, Editorial Calendars & Performance Analytics',
     ],
   },
 ];
 
 export const workProjectsList: WorkProject[] = [
+  // ==========================================
+  // TAB 0: CURRENT ROLE — NORFOLK TECHNOLOGY SERVICES PVT LTD.
+  // ==========================================
+  {
+    id: 'norfolk-mnc-multi-brand-strategy',
+    title: 'Multi-Brand Social Media Strategy, Content Operations & Paid Ads',
+    client: 'Norfolk Technology Services Pvt Ltd.',
+    category: 'social-media-strategist',
+    role: 'Social Media Manager & Strategist',
+    period: '2026 – Present',
+    headline:
+      'Leading social media strategy, content production workflows, and paid acquisition across 5 group companies—covering research, copywriting, design-team briefing, captions, scheduling, Google Ads, and Meta Ads.',
+    deliverables: [
+      'Built tailored social media strategies, audience messaging, and monthly content calendars for 5 distinct companies under the organization',
+      'Managed active brand presence across Instagram, Facebook, X, LinkedIn, Threads, and YouTube with platform-appropriate formats',
+      'Handled content research, trend discovery, script & post copywriting, and structured creative briefs for the in-house design team',
+      'Reviewed final creatives for visual consistency, wrote platform-tailored captions and hashtags, and managed daily posting and scheduling',
+      'Planned, launched, and optimized paid campaigns across Google Ads (Search & Display) and Meta Ads (Facebook & Instagram)',
+      'Monitored engagement, reach, CTR, CPC, and conversion metrics to refine ongoing content and ad spend',
+    ],
+    impactMetrics: [
+      { label: 'Portfolio', value: '5 Brands' },
+      { label: 'Platforms', value: '6 Networks' },
+      { label: 'Paid Media', value: 'Google & Meta' },
+    ],
+    tools: [
+      'Google Ads',
+      'Meta Ads Manager',
+      'LinkedIn',
+      'YouTube',
+      'Instagram',
+      'X (Twitter)',
+      'Threads',
+      'Buffer',
+      'Google Analytics (GA4)',
+      'Notion',
+    ],
+    spotlight: true,
+    visualTheme: {
+      bgGradient: 'from-indigo-950/15 via-blue-950/10 to-stone-900/5',
+      badgeLabel: 'Current Role · Strategy & Paid Media',
+      accentColor: 'text-indigo-700',
+    },
+    caseStudy: {
+      overview:
+        'At Norfolk Technology Services Pvt Ltd., a multinational organization operating 5 distinct group companies, I work as Social Media Manager & Strategist overseeing both strategic planning and daily execution across Instagram, Facebook, X, LinkedIn, Threads, and YouTube.',
+      challenge:
+        'Running social channels for 5 separate brands at once requires keeping each brand voice distinct, coordinating smoothly with an internal design team at steady volume, and connecting organic content with paid acquisition across Google Ads and Meta Ads.',
+      solution:
+        'Set up a repeatable creative and publishing workflow: researching relevant topics and trends, writing scripts and structured briefs for the design team, polishing final assets with tailored captions and scheduling queues, and pairing organic calendars with targeted Google Ads and Meta Ads campaigns.',
+      results: [
+        'Established clear, distinct content calendars and brand voices across all 5 companies.',
+        'Maintained reliable publishing schedules across Instagram, Facebook, X, LinkedIn, Threads, and YouTube.',
+        'Tightened collaboration and turnaround times between copywriting and the in-house design team.',
+        'Aligned organic brand content with Google Ads and Meta Ads campaigns to support qualified reach and leads.',
+      ],
+      keyTakeaway:
+        'Effective multi-brand social management comes down to clear strategy paired with steady execution—keeping research, writing, design direction, publishing, and paid ads moving in sync.',
+    },
+  },
+
   // ==========================================
   // TAB 1: SOCIAL MEDIA EXECUTIVE — 1 UNIFIED COMPREHENSIVE CASE
   // ==========================================
@@ -156,7 +244,7 @@ export const workProjectsList: WorkProject[] = [
     client: 'Shiv Shakti Developers Builders Pvt Ltd.',
     category: 'social-media',
     role: 'Social Media Executive',
-    period: 'Feb 2024 – Present',
+    period: 'Feb 2024 – 2026',
     headline:
       'Managed end-to-end digital marketing across 4 site accounts and 3 social platforms: designed 230+ creatives, edited 220+ reels, executed 12+ Meta ad campaigns from strategy to launch, and automated multi-account scheduling & lead routing via Buffer and HubSpot.',
     deliverables: [

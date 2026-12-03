@@ -16,7 +16,7 @@ const PortfolioContext = createContext<PortfolioContextType | undefined>(undefin
 
 export const PortfolioProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [activeSection, setActiveSection] = useState<NavSection>('home');
-  const [activeWorkCategory, setActiveWorkCategory] = useState<WorkCategory>('social-media');
+  const [activeWorkCategory, setActiveWorkCategory] = useState<WorkCategory>('social-media-strategist');
   const [currentTime, setCurrentTime] = useState<string>('');
 
   useEffect(() => {

@@ -1,12 +1,25 @@
 export type NavSection = 'home' | 'work' | 'professional' | 'certifications' | 'academic';
 
-export type WorkCategory = 'social-media' | 'freelancing' | 'graphic-design' | 'self-editing' | 'all';
+export type WorkCategory =
+  | 'social-media-strategist'
+  | 'social-media'
+  | 'freelancing'
+  | 'graphic-design'
+  | 'self-editing'
+  | 'all';
 
 export interface WorkProject {
   id: string;
   title: string;
   client: string;
-  category: 'social-media' | 'freelancing' | 'graphic-design' | 'video-editing' | 'image-editing' | 'self-editing';
+  category:
+    | 'social-media-strategist'
+    | 'social-media'
+    | 'freelancing'
+    | 'graphic-design'
+    | 'video-editing'
+    | 'image-editing'
+    | 'self-editing';
   role: string;
   period: string;
   headline: string;

@@ -8,6 +8,70 @@ interface ToolLogoBadgeProps {
 export const renderToolIcon = (name: string, sizeClass = 'w-3.5 h-3.5'): React.ReactNode => {
   const lower = name.toLowerCase();
 
+  // Google Ads
+  if (lower.includes('google ads')) {
+    return (
+      <svg viewBox="0 0 24 24" className={sizeClass} fill="none">
+        <path d="M3.6 17.4L10.3 5.8a2.2 2.2 0 013.8 2.2L7.4 19.6a2.2 2.2 0 01-3.8-2.2z" fill="#FBBC04" />
+        <path d="M20.4 17.4L13.7 5.8a2.2 2.2 0 00-3.8 2.2l6.7 11.6a2.2 2.2 0 003.8-2.2z" fill="#4285F4" />
+        <circle cx="5.5" cy="18.5" r="2.2" fill="#34A853" />
+      </svg>
+    );
+  }
+
+  // Google Analytics / GA4
+  if (lower.includes('analytics') || lower.includes('ga4')) {
+    return (
+      <svg viewBox="0 0 24 24" className={sizeClass} fill="none">
+        <rect x="16" y="4" width="4" height="16" rx="2" fill="#F9AB00" />
+        <rect x="10" y="10" width="4" height="10" rx="2" fill="#E37400" />
+        <circle cx="6" cy="18" r="2" fill="#E37400" />
+      </svg>
+    );
+  }
+
+  // LinkedIn
+  if (lower.includes('linkedin')) {
+    return (
+      <svg viewBox="0 0 24 24" className={sizeClass} fill="none">
+        <rect width="24" height="24" rx="5" fill="#0A66C2" />
+        <circle cx="8" cy="8.5" r="1.4" fill="#FFFFFF" />
+        <path d="M6.8 11.2h2.4V18H6.8v-6.8zm4.2 0h2.3v1c.4-.7 1.2-1.2 2.2-1.2 2 0 2.8 1.3 2.8 3.2V18h-2.4v-3.4c0-.9-.3-1.5-1.2-1.5-.8 0-1.3.5-1.3 1.5V18H11v-6.8z" fill="#FFFFFF" />
+      </svg>
+    );
+  }
+
+  // YouTube
+  if (lower.includes('youtube')) {
+    return (
+      <svg viewBox="0 0 24 24" className={sizeClass} fill="none">
+        <rect x="2" y="5" width="20" height="14" rx="4" fill="#FF0000" />
+        <path d="M10 9l5.5 3-5.5 3V9z" fill="#FFFFFF" />
+      </svg>
+    );
+  }
+
+  // X / Twitter
+  if (lower === 'x' || lower.includes('twitter') || lower.includes('x (')) {
+    return (
+      <svg viewBox="0 0 24 24" className={sizeClass} fill="none">
+        <rect width="24" height="24" rx="5" fill="#111111" />
+        <path d="M6.5 6h2.8l3.2 4.4L16.2 6h1.6l-4.5 5.4L18 18h-2.8l-3.5-4.8L7.7 18H6.1l4.8-5.7L6.5 6z" fill="#FFFFFF" />
+      </svg>
+    );
+  }
+
+  // Threads
+  if (lower.includes('threads')) {
+    return (
+      <svg viewBox="0 0 24 24" className={sizeClass} fill="none">
+        <rect width="24" height="24" rx="5" fill="#111111" />
+        <circle cx="12" cy="12" r="5.5" stroke="#FFFFFF" strokeWidth="1.6" />
+        <path d="M14.5 12.2c0 1.4-1 2.3-2.5 2.3-1.4 0-2.3-.9-2.3-2.1 0-1.3 1-2.1 2.4-2.1 1 0 1.8.4 2.4 1.1" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" />
+      </svg>
+    );
+  }
+
   // Meta Ads Manager
   if (lower.includes('meta ads') || lower.includes('ads manager')) {
     return (

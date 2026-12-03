@@ -8,7 +8,11 @@ export const vrushinProfile: VrushinProfile = {
     "Hello! I'm Vrushin and you're currently exploring my tiny corner of the internet. I use this space to project my ideas, build business telemetry models, and explore applied AI systems.",
   summaryBullets: [
     {
-      text: 'Social Media Executive at Shiv Shakti Developers Builders Pvt Ltd.',
+      text: 'Social Media Manager & Strategist at Norfolk Technology Services Pvt Ltd.',
+      linkSection: 'work',
+    },
+    {
+      text: 'Former Social Media Executive at Shiv Shakti Developers Builders Pvt Ltd.',
       linkSection: 'work',
     },
     {
@@ -52,6 +56,13 @@ export const vrushinProfile: VrushinProfile = {
 };
 
 export const homeProjectsPreview: ProjectPreviewItem[] = [
+  {
+    id: 'norfolk-technology-services',
+    title: 'Norfolk Technology Services · Social Media Manager & Strategist',
+    description: 'Multi-brand social strategy, content workflows, Google Ads & Meta Ads',
+    iconBg: '#1e3a8a',
+    iconText: 'NT',
+  },
   {
     id: 'shiv-shakti-developers',
     title: 'Shiv Shakti Developers · Social Media Executive',
